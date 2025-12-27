@@ -1,0 +1,29 @@
+<html>
+    <head></head>
+    <body>
+        <input type="text" id="txtfirstname" placeholder="enter your first name"><br>
+        <input type="text" id="txtlastname" placeholder="enter your last name"><br>
+        <input type="text" id="txtemail" placeholder="enter your email address"><br>
+        <input type="text" id="txtusername" placeholder="enter your username"><br>
+        <input type="password" id="txtpassword" placeholder="enter your password"><br>
+        <input type="button" onclick="btnregister()" value="Register">
+        <script type="text/javascript">
+            function btnregister(){
+                txtfirstname = document.getElementById('txtfirstname').value;
+                txtlastname = document.getElementById('txtlastname').value;
+                txtemail = document.getElementById('txtemail').value;
+                txtusername = document.getElementById('txtusername').value;
+                txtpassword = document.getElementById('txtpassword').value;
+
+                localStorage.setItem('user_ka_first_name',txtfirstname);
+                localStorage.setItem('user_ka_last_name',txtlastname);
+                localStorage.setItem('user_ka_email',txtemail);
+                localStorage.setItem('user_ka_username',txtusername);
+                localStorage.setItem('user_ka_password',txtpassword);
+
+                
+                
+            }
+        </script>
+    </body>
+</html>
